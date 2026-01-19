@@ -1,0 +1,13 @@
+name = "ipa-oshirase"
+main = "src/index.ts"
+compatibility_date = "2024-09-23"
+
+[triggers]
+crons = ["0 */3 * * *"]
+
+[[kv_namespaces]]
+binding = "STATE"
+id = "19dfdae83ed1442da7c7e02ad999cc12"
+
+[vars]
+# NOTIFY_WEBHOOK will be stored as a secret; leave empty here.
